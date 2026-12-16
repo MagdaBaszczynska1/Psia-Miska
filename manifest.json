@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Psia miska – dziennik karmienia",
+  "short_name": "Psia miska",
+  "description": "Dziennik karmienia psa: posiłki, przysmaki i obserwacje.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4e6cc",
+  "theme_color": "#f4e6cc",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

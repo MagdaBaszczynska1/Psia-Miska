@@ -1,0 +1,55 @@
+PSIA MISKA — APLIKACJA PWA
+=========================
+
+W paczce jest gotowa aplikacja w stylu malarskiej groteski. Grafiki i fonty
+są w index.html. Nie trzeba instalować npm, Pythona ani serwera aplikacji.
+
+PLIKI
+- index.html                 aplikacja
+- manifest.json              nazwa, ikony, tryb pełnoekranowy
+- sw.js                      obsługa wersji offline
+- icon-180.png               ikona iPhone
+- icon-192.png, icon-512.png   ikony PWA
+- icon-maskable-512.png      ikona dostosowana do maskowania
+- .nojekyll                  informacja dla GitHub Pages (opcjonalna)
+
+PUBLIKACJA NA GITHUB PAGES
+1. Rozpakuj ZIP na Macu.
+2. Na GitHubie utwórz nowe publiczne repozytorium psia-miska.
+3. Wejdź w repozytorium, wybierz Add file > Upload files.
+4. Przeciągnij do niego wszystkie pliki z paczki (nie cały ZIP i nie
+   zewnętrzny folder). index.html, manifest.json i sw.js powinny być
+   w tym samym katalogu. Zatwierdź przez Commit changes.
+5. Otwórz Settings > Pages.
+6. W Build and deployment wybierz Deploy from a branch.
+7. Wybierz main i /(root), potem Save.
+8. Gdy GitHub Pages zakończy publikację, otwórz wyświetlony w Settings > Pages
+   adres HTTPS, zwykle https://TWOJ-LOGIN.github.io/psia-miska/.
+   Na iPhonie otwórz dokładnie ten sam adres.
+
+DODANIE NA IPHONE
+1. Przy aktywnym internecie otwórz adres przez Safari.
+2. Naciśnij Udostępnij (ikona kwadratu ze strzałką) albo menu strony >
+   Udostępnij, zależnie od wersji iOS.
+3. Wybierz Do ekranu początkowego / Dodaj do ekranu początkowego.
+4. Włącz Otwórz jako aplikację internetową, jeśli iOS pokazuje tę opcję.
+5. Naciśnij Dodaj. Pojawi się ikona Psiej miski.
+6. Uruchom ją pierwszy raz z internetem. Poczekaj na załadowanie,
+   a następnie sprawdź tryb samolotowy: aplikacja powinna się otworzyć
+   z wcześniej zapisanej kopii offline.
+
+DANE I KOPIE
+Wpisy i zdjęcia są zapisywane lokalnie przez IndexedDB. Nie są wysyłane
+na GitHub ani automatycznie synchronizowane z innymi urządzeniami.
+Jeśli masz dane w starszej aplikacji, najpierw pobierz kopię JSON w
+zakładce Dane, a potem wczytaj ją w nowej aplikacji na iPhonie.
+Nie umieszczaj prywatnych kopii JSON ze zdjęciami w publicznym repozytorium.
+Czyszczenie danych witryny może usunąć wpisy. Wykonuj kopie regularnie.
+
+AKTUALIZACJA
+Podczas kolejnych zmian zastąp odpowiednie pliki na hostingu i zwiększ
+numer CACHE_NAME w sw.js (np. v1 na v2). Nie zmieniaj nazwy bazy IndexedDB,
+jeżeli chcesz zachować wpisy. Plik działa poprawnie z HTTPS na hostingu,
+ale działanie pełnego PWA i offline należy sprawdzić w Safari.
+Nie otwieraj do codziennego użytku samego pliku lokalnego przez Pliki — tryb
+offline i pamięć przeglądarki mogą działać inaczej.
