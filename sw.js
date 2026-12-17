@@ -2,7 +2,7 @@
 'use strict';
 const SCOPE = self.registration.scope;
 const CACHE_PREFIX = 'psia-miska-groteska:' + SCOPE + ':';
-const CACHE_NAME = CACHE_PREFIX + 'v1';
+const CACHE_NAME = CACHE_PREFIX + 'v2';
 const INDEX = new URL('index.html', SCOPE).href;
 const ROOT = new URL(SCOPE);
 const INDEX_PATH = new URL(INDEX).pathname;
